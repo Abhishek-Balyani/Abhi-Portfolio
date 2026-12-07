@@ -1,11 +1,11 @@
 {
-    "name": "abhi_portfolio",
-    "short_name": "abhi_portfolio",
+    "name": "Abhishek Balyani | Portfolio",
+    "short_name": "Abhishek Balyani",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#0175C2",
-    "theme_color": "#0175C2",
-    "description": "A new Flutter project.",
+    "background_color": "#0F172A",
+    "theme_color": "#0F172A",
+    "description": "Portfolio of Abhishek Balyani — Flutter & Mobile Software Engineer.",
     "orientation": "portrait-primary",
     "prefer_related_applications": false,
     "icons": [
